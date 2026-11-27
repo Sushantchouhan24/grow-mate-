@@ -1,0 +1,7 @@
+# Allow crawling of public gardening pages
+User-agent: *
+Allow: /
+Disallow: /api/
+Disallow: /settings
+
+Sitemap: https://growmate.app/sitemap.xml

@@ -1,0 +1,17 @@
+{
+  "name": "GrowMate – AI Home Gardening",
+  "short_name": "GrowMate",
+  "description": "AI-Powered Home Gardening Platform for Beginners. Grow Your Own Green World.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#FAF9F3",
+  "theme_color": "#174C35",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
